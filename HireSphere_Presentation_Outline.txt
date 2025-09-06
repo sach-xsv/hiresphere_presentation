@@ -1,0 +1,123 @@
+
+# HireSphere: AI-Driven Technical Interviewer
+## 30-Minute Presentation Outline
+
+### Slide 1: Title Slide (2 min)
+- HireSphere Logo & Title
+- "AI-Driven Technical Interviewer for Smart Recruitment"
+- PG-Diploma in Artificial Intelligence - February 2025
+- [IMAGE: Professional title slide with HireSphere branding]
+
+### Slide 2: Agenda (1 min)
+- Problem Statement & Motivation
+- System Overview & Architecture
+- Technical Implementation
+- Live Demo
+- Results & Performance
+- Future Scope & Conclusion
+
+### Slide 3: The Recruitment Challenge (3 min)
+- Traditional recruitment bottlenecks
+- Manual screening takes 30+ minutes per candidate
+- Inconsistent evaluation across interviewers
+- Human bias in selection process
+- [IMAGE: Recruitment problems infographic]
+
+### Slide 4: Why AI in Recruitment? (2 min)
+- 90% reduction in screening time
+- Objective, bias-free evaluation
+- Scalable to handle thousands of candidates
+- Consistent scoring across all interviews
+- Real-time feedback and reporting
+
+### Slide 5: HireSphere Solution Overview (3 min)
+- End-to-end AI recruitment pipeline
+- Resume-Job semantic matching
+- Adaptive AI interviews
+- Automated scoring & reporting
+- [IMAGE: System architecture diagram]
+
+### Slide 6: Technical Architecture (4 min)
+- Module 1: Resume Parsing & Vector Embeddings
+- Module 2: Semantic Similarity Search (FAISS)
+- Module 3: LLM-Powered Interview Engine
+- Module 4: Automated Scoring & Reporting
+- [IMAGE: Technical workflow diagram]
+
+### Slide 7: Technology Stack (2 min)
+- Python 3.11 + Streamlit for UI
+- HuggingFace Transformers (all-MiniLM-L6-v2)
+- FAISS for vector similarity search
+- Groq Llama-3 for question generation
+- SQLite for data persistence
+- [CHART: Technology stack pie chart]
+
+### Slide 8: AI-Powered Resume Matching (3 min)
+- Vector embeddings for semantic understanding
+- 86% matching precision vs 20% keyword-based
+- Real-time similarity computation
+- Top-5 candidate shortlisting
+- [IMAGE: Vector similarity visualization]
+
+### Slide 9: Adaptive Interview Engine (4 min)
+- Dynamic question generation based on:
+  - Job description context
+  - Candidate resume analysis
+  - Previous answer quality
+- Difficulty adaptation (Easy → Medium → Hard)
+- Topic rotation for comprehensive evaluation
+- [CHART: Adaptive difficulty progression]
+
+### Slide 10: Live Demo - Recruiter Dashboard (2 min)
+- Job posting interface
+- AI-powered shortlisting
+- Candidate ranking with justifications
+- [IMAGE: Recruiter dashboard mockup]
+
+### Slide 11: Live Demo - Candidate Interview (3 min)
+- Interactive interview interface
+- Real-time question generation
+- Immediate scoring feedback
+- Progress tracking
+- [IMAGE: Interview interface demonstration]
+
+### Slide 12: Performance Results (2 min)
+- 86% resume-job matching precision
+- 12.4 minutes average interview time
+- 90% reduction in recruiter workload
+- 2-second system response time
+- [CHART: Performance metrics comparison]
+
+### Slide 13: Technical Innovations (2 min)
+- Context management for long interviews
+- Prompt engineering for consistent scoring
+- Adaptive topic selection algorithms
+- Real-time vector similarity search
+
+### Slide 14: System Scalability (1 min)
+- Handles millions of resume vectors
+- Microservices-ready architecture
+- Cloud deployment compatible
+- Multi-language support potential
+
+### Slide 15: Future Enhancements (1 min)
+- Multimodal AI (video + audio analysis)
+- Industry-specific question banks
+- Advanced bias detection algorithms
+- Integration with ATS systems
+- Mobile application support
+
+### Slide 16: Conclusion & Impact (2 min)
+- Revolutionary approach to technical recruitment
+- Significant time and cost savings
+- Improved candidate experience
+- Scalable and objective evaluation
+- Ready for enterprise deployment
+
+### Slide 17: Q&A Session (3 min)
+- Thank you slide
+- Contact information
+- Questions and discussion
+
+## Total: 30 slides, 30 minutes
+## Key Visual Elements: 7 images + 3 charts + UI mockups

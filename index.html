@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HireSphere - AI-Driven Technical Interviewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h3>HireSphere</h3>
+                <div class="presentation-timer">
+                    <span id="timer">30:00</span>
+                </div>
+            </div>
+            
+            <div class="slide-navigation">
+                <div class="nav-item active" data-slide="0">
+                    <span class="slide-number">01</span>
+                    <span class="slide-title">Title & Introduction</span>
+                </div>
+                <div class="nav-item" data-slide="1">
+                    <span class="slide-number">02</span>
+                    <span class="slide-title">The Problem</span>
+                </div>
+                <div class="nav-item" data-slide="2">
+                    <span class="slide-number">03</span>
+                    <span class="slide-title">Our Solution</span>
+                </div>
+                <div class="nav-item" data-slide="3">
+                    <span class="slide-number">04</span>
+                    <span class="slide-title">Key Features</span>
+                </div>
+                <div class="nav-item" data-slide="4">
+                    <span class="slide-number">05</span>
+                    <span class="slide-title">Technical Architecture</span>
+                </div>
+                <div class="nav-item" data-slide="5">
+                    <span class="slide-number">06</span>
+                    <span class="slide-title">Technology Stack</span>
+                </div>
+                <div class="nav-item" data-slide="6">
+                    <span class="slide-number">07</span>
+                    <span class="slide-title">AI Workflow</span>
+                </div>
+                <div class="nav-item" data-slide="7">
+                    <span class="slide-number">08</span>
+                    <span class="slide-title">Performance Metrics</span>
+                </div>
+                <div class="nav-item" data-slide="8">
+                    <span class="slide-number">09</span>
+                    <span class="slide-title">Demo Interface</span>
+                </div>
+                <div class="nav-item" data-slide="9">
+                    <span class="slide-number">10</span>
+                    <span class="slide-title">Future Scope</span>
+                </div>
+            </div>
+            
+            <div class="sidebar-controls">
+                <button class="btn btn--secondary" id="startTimer">Start Timer</button>
+                <button class="btn btn--secondary" id="resetTimer">Reset</button>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Progress Bar -->
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <!-- Slide Container -->
+            <div class="slide-container">
+                <!-- Slide 1: Title -->
+                <div class="slide active" id="slide-0">
+                    <div class="slide-content title-slide">
+                        <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/4abe1560-6823-43a2-a253-177c620b1e3c.png" alt="HireSphere Logo" class="title-image">
+                        <h1>HireSphere</h1>
+                        <h2>AI-Driven Technical Interviewer for Smart Recruitment</h2>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (3 mins):</h4>
+                            <ul>
+                                <li>Welcome and introduce HireSphere as revolutionary AI interviewing solution</li>
+                                <li>Problem: Traditional recruitment is time-consuming and inconsistent</li>
+                                <li>Our solution: Intelligent automation with human-level accuracy</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2: The Problem -->
+                <div class="slide" id="slide-1">
+                    <div class="slide-content">
+                        <h1>The Recruitment Challenge</h1>
+                        <div class="content-grid">
+                            <div class="text-content">
+                                <h3>Traditional Hiring Pain Points</h3>
+                                <ul class="problem-list">
+                                    <li><strong>Time-Intensive Process:</strong> Recruiters spend 40+ hours per hire</li>
+                                    <li><strong>Inconsistent Evaluations:</strong> Subjective assessments lead to bias</li>
+                                    <li><strong>Limited Scalability:</strong> Can't handle high-volume recruitment</li>
+                                    <li><strong>Poor Candidate Experience:</strong> Lengthy, repetitive interview cycles</li>
+                                    <li><strong>High Costs:</strong> $4,000+ average cost per technical hire</li>
+                                </ul>
+                            </div>
+                            <div class="image-content">
+                                <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/d56266cf-6076-4023-99b5-f8feb1a60e93.png" alt="Traditional Recruitment Challenges">
+                            </div>
+                        </div>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (3 mins):</h4>
+                            <ul>
+                                <li>Quantify the pain: 40+ hours per hire, $4000+ cost</li>
+                                <li>Emphasize inconsistency and bias in traditional methods</li>
+                                <li>Highlight scalability limitations for growing companies</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3: Our Solution -->
+                <div class="slide" id="slide-2">
+                    <div class="slide-content">
+                        <h1>HireSphere Solution</h1>
+                        <div class="solution-overview">
+                            <div class="solution-card">
+                                <h3>🎯 Smart Matching</h3>
+                                <p>Semantic resume-job matching with 86% precision using advanced NLP</p>
+                            </div>
+                            <div class="solution-card">
+                                <h3>🤖 AI Interviews</h3>
+                                <p>Adaptive questioning that adjusts difficulty based on candidate responses</p>
+                            </div>
+                            <div class="solution-card">
+                                <h3>⚡ Instant Results</h3>
+                                <p>Automated scoring and real-time reporting in under 2 seconds</p>
+                            </div>
+                            <div class="solution-card">
+                                <h3>📊 Data-Driven</h3>
+                                <p>Comprehensive analytics and insights for better hiring decisions</p>
+                            </div>
+                        </div>
+                        <div class="value-proposition">
+                            <h3>Transform Your Hiring Process</h3>
+                            <div class="metrics-highlight">
+                                <span class="metric">90% Time Savings</span>
+                                <span class="metric">12.4 Min Interviews</span>
+                                <span class="metric">86% Accuracy</span>
+                            </div>
+                        </div>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (3 mins):</h4>
+                            <ul>
+                                <li>Introduce four core pillars of our solution</li>
+                                <li>Emphasize the 90% time savings and efficiency gains</li>
+                                <li>Highlight the precision and consistency of AI evaluation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4: Key Features -->
+                <div class="slide" id="slide-3">
+                    <div class="slide-content">
+                        <h1>Key Features</h1>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <div class="feature-icon">📄</div>
+                                <h3>Resume-Job Semantic Matching</h3>
+                                <p>Advanced NLP algorithms analyze candidate profiles against job requirements with 86% matching precision</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">🎯</div>
+                                <h3>Adaptive AI Interviews</h3>
+                                <p>Dynamic question difficulty adjustment based on real-time candidate performance analysis</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">🔢</div>
+                                <h3>Automated Scoring</h3>
+                                <p>Intelligent evaluation system provides consistent, unbiased candidate assessments</p>
+                            </div>
+                            <div class="feature-item">
+                                <div class="feature-icon">📊</div>
+                                <h3>Real-time Reporting</h3>
+                                <p>Comprehensive analytics dashboard with instant insights and detailed candidate profiles</p>
+                            </div>
+                        </div>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (3 mins):</h4>
+                            <ul>
+                                <li>Deep dive into semantic matching technology and accuracy</li>
+                                <li>Explain adaptive interview logic and personalization</li>
+                                <li>Demonstrate consistency advantage of automated scoring</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5: Technical Architecture -->
+                <div class="slide" id="slide-4">
+                    <div class="slide-content">
+                        <h1>Technical Architecture</h1>
+                        <div class="architecture-content">
+                            <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/fe356b27-c22f-49af-8aaf-898c456b9f46.png" alt="Technical Workflow" class="architecture-diagram">
+                            <div class="architecture-details">
+                                <h3>System Components</h3>
+                                <div class="component-list">
+                                    <div class="component">
+                                        <strong>Frontend:</strong> Streamlit-based user interface
+                                    </div>
+                                    <div class="component">
+                                        <strong>AI Engine:</strong> Groq Llama-3 for intelligent conversations
+                                    </div>
+                                    <div class="component">
+                                        <strong>Vector Search:</strong> FAISS for semantic similarity matching
+                                    </div>
+                                    <div class="component">
+                                        <strong>Data Storage:</strong> SQLite for candidate and session data
+                                    </div>
+                                    <div class="component">
+                                        <strong>NLP Pipeline:</strong> HuggingFace transformers for text processing
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (3 mins):</h4>
+                            <ul>
+                                <li>Walk through the technical workflow diagram</li>
+                                <li>Explain how components work together seamlessly</li>
+                                <li>Highlight scalability and performance considerations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 6: Technology Stack -->
+                <div class="slide" id="slide-5">
+                    <div class="slide-content">
+                        <h1>Technology Stack</h1>
+                        <div class="tech-stack-content">
+                            <div class="stack-chart">
+                                <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/9ef374aef6d70710443f8af2c5728ec1/5c2d1c2b-ca56-4610-a48b-a29bcb879cc6/231acabb.png" alt="Technology Stack Distribution" class="tech-chart">
+                            </div>
+                            <div class="stack-details">
+                                <h3>Core Technologies</h3>
+                                <div class="tech-grid">
+                                    <div class="tech-item">
+                                        <strong>Python (30%)</strong>
+                                        <span>Backend processing and AI integration</span>
+                                    </div>
+                                    <div class="tech-item">
+                                        <strong>LLMs/AI (25%)</strong>
+                                        <span>Groq Llama-3 for intelligent conversations</span>
+                                    </div>
+                                    <div class="tech-item">
+                                        <strong>Vector Databases (20%)</strong>
+                                        <span>FAISS for semantic search and matching</span>
+                                    </div>
+                                    <div class="tech-item">
+                                        <strong>Web Framework (15%)</strong>
+                                        <span>Streamlit for rapid UI development</span>
+                                    </div>
+                                    <div class="tech-item">
+                                        <strong>Database (10%)</strong>
+                                        <span>SQLite for data persistence</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (3 mins):</h4>
+                            <ul>
+                                <li>Explain technology choices and their benefits</li>
+                                <li>Highlight the modern AI stack advantages</li>
+                                <li>Discuss scalability and performance implications</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 7: AI Workflow -->
+                <div class="slide" id="slide-6">
+                    <div class="slide-content">
+                        <h1>AI Workflow Demonstration</h1>
+                        <div class="workflow-content">
+                            <div class="workflow-steps">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h3>Resume Analysis</h3>
+                                        <p>Extract skills, experience, and qualifications using NLP</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h3>Semantic Matching</h3>
+                                        <p>Compare candidate profile with job requirements using vector similarity</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h3>Interview Generation</h3>
+                                        <p>Create personalized questions based on role and candidate background</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h3>Adaptive Assessment</h3>
+                                        <p>Adjust question difficulty in real-time based on responses</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="difficulty-chart">
+                                <h3>Adaptive Difficulty Progression</h3>
+                                <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/9ef374aef6d70710443f8af2c5728ec1/2f07c0ce-86c3-482d-868f-8ea64ca13e8e/2720611d.png" alt="Interview Difficulty Progression" class="difficulty-graph">
+                            </div>
+                        </div>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (3 mins):</h4>
+                            <ul>
+                                <li>Walk through the four-step AI workflow process</li>
+                                <li>Explain adaptive difficulty adjustment mechanism</li>
+                                <li>Show how the system personalizes each interview</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 8: Performance Metrics -->
+                <div class="slide" id="slide-7">
+                    <div class="slide-content">
+                        <h1>Performance Metrics & Results</h1>
+                        <div class="metrics-dashboard">
+                            <div class="metric-card primary">
+                                <div class="metric-value">86%</div>
+                                <div class="metric-label">Matching Precision</div>
+                                <div class="metric-description">Accuracy in resume-job compatibility</div>
+                            </div>
+                            <div class="metric-card success">
+                                <div class="metric-value">12.4</div>
+                                <div class="metric-label">Minutes Average</div>
+                                <div class="metric-description">Interview duration per candidate</div>
+                            </div>
+                            <div class="metric-card warning">
+                                <div class="metric-value">90%</div>
+                                <div class="metric-label">Time Savings</div>
+                                <div class="metric-description">Reduction in hiring cycle time</div>
+                            </div>
+                            <div class="metric-card info">
+                                <div class="metric-value">2 sec</div>
+                                <div class="metric-label">Response Time</div>
+                                <div class="metric-description">System latency for real-time processing</div>
+                            </div>
+                        </div>
+                        <div class="comparison-table">
+                            <h3>Traditional vs HireSphere Comparison</h3>
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Metric</th>
+                                        <th>Traditional Method</th>
+                                        <th>HireSphere</th>
+                                        <th>Improvement</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Time per Hire</td>
+                                        <td>40+ hours</td>
+                                        <td>4 hours</td>
+                                        <td class="improvement">90% reduction</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Interview Duration</td>
+                                        <td>60+ minutes</td>
+                                        <td>12.4 minutes</td>
+                                        <td class="improvement">79% faster</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Consistency</td>
+                                        <td>Variable</td>
+                                        <td>86% precision</td>
+                                        <td class="improvement">Standardized</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Response Time</td>
+                                        <td>Days</td>
+                                        <td>2 seconds</td>
+                                        <td class="improvement">Instant</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (4 mins):</h4>
+                            <ul>
+                                <li>Present the impressive performance metrics</li>
+                                <li>Compare traditional vs HireSphere advantages</li>
+                                <li>Emphasize ROI and efficiency gains</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 9: Demo Interface -->
+                <div class="slide" id="slide-8">
+                    <div class="slide-content">
+                        <h1>Live Demo Interface</h1>
+                        <div class="demo-content">
+                            <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/2cda2a2f-957c-4758-ad59-f6ba5731ee0e.png" alt="HireSphere Interview Interface" class="demo-image">
+                            <div class="demo-features">
+                                <h3>Interface Highlights</h3>
+                                <ul>
+                                    <li><strong>Clean, Professional Design:</strong> User-friendly interface for both recruiters and candidates</li>
+                                    <li><strong>Real-time Progress:</strong> Live tracking of interview progress and scoring</li>
+                                    <li><strong>Adaptive Questions:</strong> Dynamic question generation based on responses</li>
+                                    <li><strong>Instant Feedback:</strong> Immediate scoring and detailed analysis</li>
+                                    <li><strong>Mobile Responsive:</strong> Works seamlessly across all devices</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (3 mins):</h4>
+                            <ul>
+                                <li>Showcase the intuitive interface design</li>
+                                <li>Demonstrate key features and user experience</li>
+                                <li>Highlight accessibility and mobile compatibility</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 10: Future Scope -->
+                <div class="slide" id="slide-9">
+                    <div class="slide-content">
+                        <h1>Future Scope & Roadmap</h1>
+                        <div class="roadmap-content">
+                            <div class="roadmap-section">
+                                <h3>🚀 Immediate Enhancements (Q3 2025)</h3>
+                                <ul>
+                                    <li>Video interview analysis with facial expression recognition</li>
+                                    <li>Multi-language support for global recruitment</li>
+                                    <li>Advanced analytics dashboard with predictive insights</li>
+                                </ul>
+                            </div>
+                            <div class="roadmap-section">
+                                <h3>🎯 Medium-term Goals (Q4 2025)</h3>
+                                <ul>
+                                    <li>Integration with popular ATS platforms (Workday, Greenhouse)</li>
+                                    <li>Custom industry-specific interview templates</li>
+                                    <li>Collaborative hiring workflows for team evaluations</li>
+                                </ul>
+                            </div>
+                            <div class="roadmap-section">
+                                <h3>🌟 Long-term Vision (2026)</h3>
+                                <ul>
+                                    <li>AI-powered candidate sourcing and outreach</li>
+                                    <li>Blockchain-verified skill certifications</li>
+                                    <li>Global talent marketplace integration</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="cta-section">
+                            <h2>Ready to Transform Your Hiring?</h2>
+                            <p>Join the AI revolution in recruitment with HireSphere</p>
+                            <div class="contact-info">
+                                <p><strong>Contact us today for a personalized demo</strong></p>
+                                <p>🌐 www.hiresphere.ai | 📧 demo@hiresphere.ai</p>
+                            </div>
+                        </div>
+                        <div class="talking-points">
+                            <h4>Key Talking Points (5 mins):</h4>
+                            <ul>
+                                <li>Present the comprehensive roadmap and future vision</li>
+                                <li>Emphasize continuous innovation and development</li>
+                                <li>Call to action: invite for demo and partnership</li>
+                                <li>Q&A session and closing remarks</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Controls -->
+            <div class="slide-controls">
+                <button class="btn btn--secondary" id="prevSlide">← Previous</button>
+                <span class="slide-counter">
+                    <span id="currentSlide">1</span> / <span id="totalSlides">10</span>
+                </span>
+                <button class="btn btn--primary" id="nextSlide">Next →</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
